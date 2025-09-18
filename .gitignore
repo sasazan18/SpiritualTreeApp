@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.vspscc
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+logs/
+
+# Vite / Node.js
+node_modules/
+dist/
+.cache/
+.vite/
+
+# System
+.DS_Store
+Thumbs.db
